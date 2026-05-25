@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Crazy Amazing Shirts helps customers design custom shirts with their own AI photos and order directly from a low-cost manufacturing partner." />
+    <link rel="canonical" href="https://crazyamazingshirts.com" />
+    <meta property="og:url" content="https://crazyamazingshirts.com" />
+    <meta property="og:title" content="Crazy Amazing Shirts | Custom AI Photo Shirts" />
+    <meta property="og:description" content="Crazy Amazing Shirts helps customers design custom shirts with their own AI photos and order directly from a low-cost manufacturing partner." />
+    <title>Crazy Amazing Shirts | Custom AI Photo Shirts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <div class="hero-branding">
+            <img src="logo.svg" alt="Crazy Amazing Shirts logo" class="hero-logo" />
+            <p class="eyebrow">Crazy Amazing Shirts</p>
+          </div>
+          <h1>Sell custom shirts with AI photos and keep pricing simple.</h1>
+          <p class="hero-copy">
+            Customers upload their favorite AI-generated image, choose colors and sizes, and we fulfill the shirt directly from a low-cost manufacturing partner. Your storefront handles the design, checkout, and customer updates.
+          </p>
+          <div class="hero-actions">
+            <a href="#builder" class="btn btn-primary">Build your shirt</a>
+            <a href="#checkout" class="btn btn-secondary">Go to checkout</a>
+            <a href="#tracking" class="btn btn-secondary">Track orders</a>
+          </div>
+          <div class="hero-note">
+            <span class="dot"></span>
+            <span>Custom orders are final sale. U.S. shipping only. If a shipment goes missing, customers can email support and we will investigate immediately.</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="hero-panel-banner">Pricing snapshot</div>
+          <div class="hero-price-row">
+            <div>
+              <p class="mini-label">Starter total</p>
+              <h2 id="heroPrice">$27.00</h2>
+            </div>
+            <div>
+              <p class="mini-label">Shipping</p>
+              <h2>$5.95</h2>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div>
+              <strong>1–5 shirts</strong>
+              <span>Flexible quantity pricing</span>
+            </div>
+            <div>
+              <strong>Direct ship</strong>
+              <span>Manufacturer-to-customer fulfillment</span>
+            </div>
+            <div>
+          <strong>Debit / credit card</strong>
+          <span>Secure Stripe-powered checkout</span>
+            <div>
+              <strong>Support email</strong>
+              <span>ben.gebreselassie.finance@gmail.com</span>
+            </div>
+          </div>
+        </aside>
+      </header>
+
+      <section class="info-strip">
+        <div class="info-pill">Low-cost fulfillment partner: <a href="https://www.printful.com" target="_blank" rel="noreferrer">Printful</a></div>
+        <div class="info-pill">No refunds on custom orders</div>
+        <div class="info-pill">Delivery tracking included</div>
+      </section>
+
+      <main id="builder" class="layout-grid">
+        <section class="controls-panel">
+          <div class="card">
+            <p class="section-label">Upload your AI photo</p>
+            <label class="upload-box" for="photoInput">
+              <input id="photoInput" type="file" accept="image/*" hidden />
+              <span class="upload-icon">⬆</span>
+              <span class="upload-text">Choose a photo for the shirt</span>
+              <small>PNG, JPG, or WEBP</small>
+            </label>
+            <div class="status-row">
+              <span id="photoName">No image selected</span>
+              <span id="photoHint" class="pill">Ready</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <p class="section-label">Design options</p>
+            <div class="field-group">
+              <label for="shirtColor">Shirt color</label>
+              <select id="shirtColor">
+                <option value="#f7efe4">Cream</option>
+                <option value="#111827">Black</option>
+                <option value="#dc2626">Red</option>
+                <option value="#1d4ed8">Blue</option>
+                <option value="#7c3aed">Purple</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="shirtSize">Size</label>
+              <select id="shirtSize">
+                <option value="S">Small</option>
+                <option value="M" selected>Medium</option>
+                <option value="L">Large</option>
+                <option value="XL">XL</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="quantity">Quantity</label>
+              <input id="quantity" type="number" min="1" max="10" value="1" />
+            </div>
+            <div class="field-group">
+              <label for="photoScale">Photo scale</label>
+              <input id="photoScale" type="range" min="70" max="130" value="100" />
+            </div>
+            <div class="field-group">
+              <label for="photoRotation">Rotation</label>
+              <input id="photoRotation" type="range" min="-10" max="10" value="0" />
+            </div>
+          </div>
+
+          <div class="card">
+            <p class="section-label">Text and style</p>
+            <div class="field-group">
+              <label for="slogan">Shirt text</label>
+              <input id="slogan" type="text" placeholder="Add a custom slogan" maxlength="40" />
+            </div>
+            <div class="field-group">
+              <label for="textColor">Text color</label>
+              <select id="textColor">
+                <option value="#111827">Dark</option>
+                <option value="#ffffff">White</option>
+                <option value="#f59e0b">Gold</option>
+              </select>
+            </div>
+            <div class="field-group checkbox-row">
+              <input id="showShadow" type="checkbox" checked />
+              <label for="showShadow">Add subtle shadow</label>
+            </div>
+          </div>
+
+          <div class="card pricing-card">
+            <p class="section-label">Pricing snapshot</p>
+            <div class="pricing-grid">
+              <div>
+                <span>Shipping</span>
+                <strong id="shippingValue">$5.95</strong>
+              </div>
+              <div>
+                <span>Your total</span>
+                <strong id="salePriceValue">$27.00</strong>
+              </div>
+              <div>
+                <span>Price includes printing</span>
+                <strong id="costValue">Included</strong>
+              </div>
+            </div>
+            <p class="pricing-note">U.S. shipping only. Pricing is kept simple and competitive so the shirt stays around $27 total.</p>
+          </div>
+
+          <div class="card action-row">
+            <button id="addToCartBtn" class="btn btn-primary" type="button">Add to cart</button>
+            <button id="downloadBtn" class="btn btn-secondary" type="button">Download mockup</button>
+            <button id="resetBtn" class="btn btn-secondary" type="button">Reset</button>
+          </div>
+        </section>
+
+        <section class="preview-panel">
+          <div class="card preview-card">
+            <div class="preview-header">
+              <div>
+                <p class="section-label">Live preview</p>
+                <h2 id="sizeLabel">Medium shirt</h2>
+              </div>
+              <span id="previewBadge" class="pill">Ready</span>
+            </div>
+
+            <div class="shirt-stage">
+              <div class="shirt-preview">
+                <div id="shirtBody" class="shirt-body">
+                  <div id="photoFrame" class="photo-frame">
+                    <img id="uploadedPhoto" alt="Uploaded custom photo preview" />
+                  </div>
+                  <div id="shirtText" class="shirt-text"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-footer">
+              <p>Use a portrait, illustration, or stylized AI image for the best print. The layout updates instantly as you tune the design.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section id="checkout" class="checkout-layout">
+        <div class="card checkout-card">
+          <p class="section-label">Checkout</p>
+          <form id="checkoutForm" class="checkout-form">
+            <div class="form-row">
+              <label>Customer name
+                <input id="customerName" type="text" required placeholder="Jordan Lee" />
+              </label>
+              <label>Email
+                <input id="customerEmail" type="email" required placeholder="customer@email.com" />
+              </label>
+            </div>
+            <label>Phone
+              <input id="customerPhone" type="tel" required placeholder="(555) 555-0100" />
+            </label>
+            <label>Street address
+              <input id="street" type="text" required placeholder="123 Main Street" />
+            </label>
+            <div class="form-row">
+              <label>City
+                <input id="city" type="text" required placeholder="Seattle" />
+              </label>
+              <label>State
+                <select id="state" required>
+                  <option value="">Select state</option>
+                  <option value="AL">Alabama</option>
+                  <option value="AK">Alaska</option>
+                  <option value="AZ">Arizona</option>
+                  <option value="AR">Arkansas</option>
+                  <option value="CA">California</option>
+                  <option value="CO">Colorado</option>
+                  <option value="CT">Connecticut</option>
+                  <option value="DE">Delaware</option>
+                  <option value="FL">Florida</option>
+                  <option value="GA">Georgia</option>
+                  <option value="HI">Hawaii</option>
+                  <option value="ID">Idaho</option>
+                  <option value="IL">Illinois</option>
+                  <option value="IN">Indiana</option>
+                  <option value="IA">Iowa</option>
+                  <option value="KS">Kansas</option>
+                  <option value="KY">Kentucky</option>
+                  <option value="LA">Louisiana</option>
+                  <option value="ME">Maine</option>
+                  <option value="MD">Maryland</option>
+                  <option value="MA">Massachusetts</option>
+                  <option value="MI">Michigan</option>
+                  <option value="MN">Minnesota</option>
+                  <option value="MS">Mississippi</option>
+                  <option value="MO">Missouri</option>
+                  <option value="MT">Montana</option>
+                  <option value="NE">Nebraska</option>
+                  <option value="NV">Nevada</option>
+                  <option value="NH">New Hampshire</option>
+                  <option value="NJ">New Jersey</option>
+                  <option value="NM">New Mexico</option>
+                  <option value="NY">New York</option>
+                  <option value="NC">North Carolina</option>
+                  <option value="ND">North Dakota</option>
+                  <option value="OH">Ohio</option>
+                  <option value="OK">Oklahoma</option>
+                  <option value="OR">Oregon</option>
+                  <option value="PA">Pennsylvania</option>
+                  <option value="RI">Rhode Island</option>
+                  <option value="SC">South Carolina</option>
+                  <option value="SD">South Dakota</option>
+                  <option value="TN">Tennessee</option>
+                  <option value="TX">Texas</option>
+                  <option value="UT">Utah</option>
+                  <option value="VT">Vermont</option>
+                  <option value="VA">Virginia</option>
+                  <option value="WA">Washington</option>
+                  <option value="WV">West Virginia</option>
+                  <option value="WI">Wisconsin</option>
+                  <option value="WY">Wyoming</option>
+                  <option value="DC">District of Columbia</option>
+                </select>
+              </label>
+              <label>ZIP code
+                <input id="zip" type="text" required placeholder="98101" />
+              </label>
+            </div>
+
+            <div class="payment-block">
+              <p class="section-label">Payment</p>
+              <div class="payment-options">
+                <label class="payment-option-card">
+                  <input type="radio" name="paymentMethod" value="Debit/Credit Card" checked />
+                  <span class="payment-option-content">
+                    <span class="payment-option-title">Debit or credit card</span>
+                    <span class="payment-option-description">Secure Stripe checkout with card entry handled by Stripe Elements.</span>
+                  </span>
+                </label>
+              </div>
+
+              <div id="cardFields" class="payment-card-fields">
+                <div id="cardElement" class="stripe-card-element"></div>
+                <p class="payment-note">Card details are encrypted by Stripe and never stored on this site.</p>
+              </div>
+            </div>
+
+            <label>Order note (optional)
+              <textarea id="orderNote" rows="3" placeholder="Tell us if you want a specific placement or sample instruction."></textarea>
+            </label>
+
+            <div class="checkout-actions">
+              <button id="checkoutSubmitBtn" class="btn btn-primary" type="submit">Place order</button>
+              <p id="checkoutMessage" class="checkout-message" aria-live="polite"></p>
+            </div>
+            <p class="policy-note">No refunds are offered on custom orders. If the delivery is lost or does not arrive, the customer can email support and we will investigate and resolve it.</p>
+          </form>
+        </div>
+
+        <div class="card summary-card">
+          <p class="section-label">Order summary</p>
+          <div id="cartSummary" class="cart-summary"></div>
+          <div class="summary-total">
+            <div>
+              <span>Subtotal</span>
+              <strong id="subtotalValue">$29.99</strong>
+            </div>
+            <div>
+              <span>Shipping</span>
+              <strong id="summaryShipping">$5.95</strong>
+            </div>
+            <div>
+              <span>Total</span>
+              <strong id="summaryTotal">$35.94</strong>
+            </div>
+          </div>
+          <p class="support-note">Questions? Email <a href="mailto:ben.gebreselassie.finance@gmail.com">ben.gebreselassie.finance@gmail.com</a>.</p>
+        </div>
+      </section>
+
+      <section id="tracking" class="tracking-layout">
+        <div class="card">
+          <p class="section-label">Customer delivery tracking</p>
+          <div class="tracking-controls">
+            <input id="trackingInput" type="text" placeholder="Enter your order number" />
+            <button id="trackBtn" class="btn btn-primary" type="button">Track order</button>
+          </div>
+          <div id="trackingResult" class="tracking-result">Enter an order number to see the latest shipment status.</div>
+        </div>
+
+        <div class="card">
+          <p class="section-label">Shipping status guide</p>
+          <div class="status-guide">
+            <div>
+              <strong>Queued at factory</strong>
+              <p>Your custom shirt is being prepared for production.</p>
+            </div>
+            <div>
+              <strong>In transit</strong>
+              <p>The manufacturer has shipped the package and it is on the way.</p>
+            </div>
+            <div>
+              <strong>Delivered</strong>
+              <p>The order arrived at the customer address.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="18" x2="286" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="109" y1="30" x2="211" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="92" y1="24" x2="234" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="304" height="104" rx="28" fill="url(#bg)"/>
+
+  <path d="M112 44C112 37.3726 117.373 32 124 32H196C202.627 32 208 37.3726 208 44V80C208 86.6274 202.627 92 196 92H124C117.373 92 112 86.6274 112 80V44Z" fill="url(#shirt)"/>
+  <path d="M112 47C112 40.3726 117.373 35 124 35H196C202.627 35 208 40.3726 208 47V77C208 83.6274 202.627 89 196 89H124C117.373 89 112 83.6274 112 77V47Z" stroke="rgba(15,23,42,0.22)" stroke-width="1.5"/>
+
+  <path d="M126 38C126 31.3726 131.373 26 138 26H182C188.627 26 194 31.3726 194 38V54C194 60.6274 188.627 66 182 66H162V48C162 45.7909 160.209 44 158 44H146C143.791 44 142 45.7909 142 48V66H138C131.373 66 126 60.6274 126 54V38Z" fill="#0F172A" opacity="0.12"/>
+
+  <path d="M108 58C108 50.268 114.268 44 122 44H198C205.732 44 212 50.268 212 58V72C212 79.732 205.732 86 198 86H122C114.268 86 108 79.732 108 72V58Z" fill="#111827" opacity="0.08"/>
+
+  <circle cx="160" cy="62" r="24" fill="url(#accent)" opacity="0.95"/>
+  <path d="M150 56C150 49.3726 155.373 44 162 44C168.627 44 174 49.3726 174 56V68C174 74.6274 168.627 80 162 80C155.373 80 150 74.6274 150 68V56Z" fill="#F8FAFC" opacity="0.85"/>
+
+  <path d="M142 74C140.343 74 139 75.3431 139 77V83C139 84.6569 140.343 86 142 86H178C179.657 86 181 84.6569 181 83V77C181 75.3431 179.657 74 178 74H142Z" fill="#0F172A" opacity="0.12"/>
+
+  <text x="160" y="100" text-anchor="middle" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1">CRAZY AMAZING SHIRTS</text>
+</svg>
